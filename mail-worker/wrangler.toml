@@ -36,3 +36,5 @@ crons = ["0 * * * *"]
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
+
+# Deployment branch: deploy-v3.2.0
